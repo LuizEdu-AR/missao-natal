@@ -1,0 +1,9 @@
+.stats{display:flex;justify-content:space-around;margin:20px 0;gap:8px}
+.stats div{font-size:12px;color:#b9cecb}
+.stats strong{display:block;font-size:24px;color:#f9f4e8}
+.field{border:1px solid #ffffff30;border-radius:16px;overflow:hidden;background:linear-gradient(#153c50,#36717c 82%,#a5cbd0 82%,#426b76 100%);position:relative}
+.field:before{content:'❄';position:absolute;left:5%;top:12%;font-size:32px;opacity:.3;pointer-events:none}
+canvas{display:block;width:100%;height:auto}
+.controls{display:flex;justify-content:center;gap:16px;margin:14px 0}
+.controls button{min-width:90px;font-size:26px;touch-action:none;user-select:none}
+@media(max-width:480px){.stats strong{font-size:20px}}

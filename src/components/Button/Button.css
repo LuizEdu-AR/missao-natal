@@ -1,0 +1,5 @@
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid #ffffff35;background:#ffffff0b;border-radius:12px;padding:12px 20px;transition:background .15s}
+button:hover,button:focus-visible{background:#ffffff22;outline:2px solid #e9c77d;outline-offset:2px}
+.primary{background:#a82d3c;border:1px solid #e9c77d;color:white;font-weight:700;padding:15px 28px}
+.primary:hover{background:#c23b4a}
+.quiet{border:0;background:transparent}
